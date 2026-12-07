@@ -1,0 +1,5 @@
+Premium Liquid Glass update
+
+Your complete portfolio is included with images/profile.jpg.
+To use this update in an existing project, replace its style.css with this folder's style.css.
+Keep index.html and images/profile.jpg together in the same project structure.
